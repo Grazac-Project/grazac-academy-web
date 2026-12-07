@@ -189,6 +189,20 @@ const Home = () => (
       </div>
     </div>
 
+    <section className="gz-section gz-section--video">
+      <div className="gz-container">
+        <Reveal className="gz-video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/Kh5RdOsfXSU?rel=0"
+            title="Grazac Academy video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </Reveal>
+      </div>
+    </section>
+
     <section className="gz-section">
       <div className="gz-container">
         <Reveal>
