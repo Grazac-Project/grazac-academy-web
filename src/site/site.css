@@ -2363,6 +2363,26 @@
   height: 100%;
   border: 0;
 }
+.gz-section--video {
+  padding-bottom: 0;
+}
+.gz-video {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--gz-purple);
+  box-shadow: var(--gz-shadow-lg);
+}
+.gz-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 .gz-story__poster {
   position: absolute;
   inset: 0;
