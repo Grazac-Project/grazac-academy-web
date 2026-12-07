@@ -35,7 +35,7 @@ export const links = {
 
 // Top-of-page announcement. Set `text` to "" to hide it.
 export const announcement = {
-  text: "Applications for Cohort 19 are open. Early registration closes Dec 20th and classes start by January 11th.",
+  text: "Applications for Cohort 19 are open. Early registration closes Dec 23rd and classes start by January 11th.",
   cta: "Register now",
   href: "/signup",
 };
